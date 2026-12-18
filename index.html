@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Флора фрагментов — экспериментальный инструмент Павловой Юлии для превращения фотографий в графические постеры.">
+  <title>Флора фрагментов — графическая мастерская</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="wordmark" href="#top" aria-label="Флора фрагментов — наверх"><span class="mark">✳</span> ФЛОРА <i>ФРАГМЕНТОВ</i></a><a class="top-link" href="#about">Об авторе <span>↗</span></a></header>
+  <main id="top">
+    <section class="studio section-shell" id="studio">
+      <div class="section-heading"><h2>Создайте композицию</h2></div>
+      <div class="workspace">
+        <div class="canvas-column">
+          <div class="canvas-wrap"><canvas id="artCanvas" aria-label="Предпросмотр графического постера"></canvas><div class="canvas-empty" id="emptyState"><span>＋</span><b>Здесь появится ваша фотография</b><small>JPG, PNG или WebP</small></div><div class="canvas-caption">FIG. 01 — COMPOSITION STUDY</div></div>
+          <div class="canvas-actions"><label class="button button-secondary upload-button">↑ <span>Загрузить фото</span><input id="fileInput" type="file" accept="image/*"></label><button class="button button-secondary reset-button" id="resetBtn" type="button">Сбросить <span>↺</span></button><button class="button button-primary" id="downloadBtn" type="button">Скачать постер <span>↓</span></button></div>
+        </div>
+        <aside class="controls" aria-label="Настройки эффекта">
+          <div class="controls-head"><span>ПАРАМЕТРЫ</span><span class="mono">01—04</span></div>
+          <div class="control-group"><div class="control-title"><span>Фрагменты</span><span class="control-hint">РАМКИ</span></div>
+            <label class="range-row"><span>Количество</span><output id="countOut">12</output><input id="count" type="range" min="4" max="28" value="12"></label>
+            <label class="range-row"><span>Размер</span><output id="sizeOut">42%</output><input id="size" type="range" min="20" max="72" value="42"></label>
+          </div>
+          <div class="control-group"><div class="control-title"><span>Графика</span><span class="control-hint">ТОЧКИ И ШТРИХИ</span></div>
+            <label class="range-row"><span>Плотность</span><output id="densityOut">58%</output><input id="density" type="range" min="10" max="100" value="58"></label>
+            <label class="select-row" for="distribution"><span>Распределение</span><select id="distribution"><option value="flow">Свободное</option><option value="cluster">Собранное</option></select></label>
+          </div>
+          <div class="control-group"><div class="control-title"><span>Линии</span><span class="control-hint">ОБВОДКА</span></div>
+            <label class="range-row"><span>Толщина</span><output id="weightOut">1.2 px</output><input id="weight" type="range" min="5" max="30" value="12"></label>
+            <label class="range-row"><span>Прозрачность</span><output id="opacityOut">78%</output><input id="opacity" type="range" min="20" max="100" value="78"></label>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about section-shell" id="about"><div class="about-content"><h2>Привет!</h2><p class="about-text">Это моя первая работа в Codex — я создаю сайт с собственным инструментом для обработки фотографий. До этого я пользовалась бесплатной версией ChatGPT в браузере, а теперь пробую пройти весь путь от идеи и интерфейса до работающего проекта. Мне интересно посмотреть, как фотографию можно преобразовать с помощью кода, не теряя её выразительности. Этот проект объединяет эксперимент с генеративной графикой и моё знакомство с веб-разработкой.</p><span class="signature">Павлова Юлия</span></div></section>
+
+    <section class="gallery section-shell" id="gallery"><div class="section-heading"><h2>Галерея фрагментов</h2></div><div class="gallery-grid">
+      <article class="gallery-card"><div class="gallery-image"><img src="assets/flora-fragmentov.png" alt="Постер с красными сетчатыми лепестками и прямоугольными фрагментами" loading="lazy" decoding="async"></div></article>
+      <article class="gallery-card"><div class="gallery-image"><img src="assets/flora-fragmentov-2.png" alt="Постер с розовыми лотосами в бирюзовой воде" loading="lazy" decoding="async"></div></article>
+      <article class="gallery-card"><div class="gallery-image"><img src="assets/flora-fragmentov-1.png" alt="Абстрактный постер с мягкими синими, фиолетовыми и бирюзовыми формами" loading="lazy" decoding="async"></div></article>
+    </div><p class="gallery-note"><span>✳</span> Постеры собраны из фотографических фрагментов с помощью инструмента «Флора фрагментов».</p></section>
+  </main>
+  <footer class="footer"><a class="wordmark" href="#top"><span class="mark">✳</span> ФЛОРА <i>ФРАГМЕНТОВ</i></a><span>ПАВЛОВА ЮЛИЯ · 2026</span><a href="#top">НАВЕРХ ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>

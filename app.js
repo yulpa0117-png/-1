@@ -87,7 +87,7 @@
       if (random()<.62) { const radius=1+random()*1.7; ctx.beginPath();ctx.arc(x,y,radius,0,Math.PI*2);ctx.fill(); }
       else { const len=5+random()*14; ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+len,y+(random()-.5)*1.5);ctx.stroke(); }
     }
-    ctx.fillStyle=`rgba(248,246,235,${alpha*.75})`;ctx.font=`${Math.max(8,w*.014)}px "Golos Text", sans-serif`;ctx.letterSpacing='1px';ctx.fillText('FIELD STUDY  /  FLORA',ax+14,ay+ah-14);
+    ctx.fillStyle=`rgba(248,246,235,${alpha*.75})`;ctx.font=`${Math.max(8,w*.014)}px "Golos Text", sans-serif`;ctx.letterSpacing='1px';
     ctx.restore();
   }
   function updateOutputs() {

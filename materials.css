@@ -76,3 +76,14 @@
     gap: 12px;
   }
 }
+.flora-mark {
+  display: block;
+  width: 1em;
+  height: 1em;
+}
+
+.wordmark .mark,
+.gallery-note span {
+  display: inline-block;
+}
+
